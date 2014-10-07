@@ -11,11 +11,16 @@ Moro user:
 * `cd ~/sw; wget http://downloads.typesafe.com/play/2.2.4/play-2.2.4.zip; unzip play-2.2.4`
 * `cd ~/doc; git clone https://github.com/wolfe-pack/wolfe-docs.git`
 * `cd ~/src; git clone https://github.com/wolfe-pack/moro.git`
+* In `crontab -e`, add
+```
+*/5 * * * * cd ~moro/src/moro && git -q pull origin master
+*/5 * * * * cd ~moro/doc/wolfe-docs && git -q pull origin master
+```
 * In `~/src/moro/conf/application.conf` put the following:
-    ```
-    moro {
-     docRoot = "/home/moro/doc/wolfe-docs/"
-     views.editor.enabled = false
-    }
-    ```
+```
+moro {
+ docRoot = "/home/moro/doc/wolfe-docs/"
+ views.editor.enabled = false
+}
+```
 * `cd ~/src/moro; ~/sw/play-2.2.4/play run`
