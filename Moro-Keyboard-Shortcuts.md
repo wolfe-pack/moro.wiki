@@ -1,0 +1,16 @@
+| Shortcut      | Action        |
+| ------------- | ------------- |
+| Ctrl+Enter       | Execute Cell      |
+| Shift+Enter      | Insert Cell Below |
+| Ctrl+Shift+Enter | Insert Cell Below (Toggle Mode) |
+| Shift+Del        | Delete Cell       |
+| Ctrl+W           | Change Mode to Wolfe            |
+| Ctrl+S           | Change Mode to Scala            |
+| Ctrl+M           | Change Mode to Markdown         |
+
+All of the [[ACE editor|https://github.com/ajaxorg/ace/wiki/Default-Keyboard-Shortcuts]] shortcuts also apply.
+
+Apart from these, the editors have the following *unified* behaviors.
+* Moving cursor with arrow keys goes between editors
+* Backspace with cursor at beginning of editor merges it with the previous one
+* Delete with cursor at end of editor merges it with the next one
