@@ -1,8 +1,8 @@
 | Shortcut      | Action        |
 | ------------- | ------------- |
 | Ctrl+Enter       | Execute Cell      |
-| Shift+Enter      | Insert Cell Below |
-| Ctrl+Shift+Enter | Insert Cell Below (Toggle Mode) |
+| Shift+Enter      | Split Cell Below |
+| Ctrl+Shift+Enter | Insert Empty Cell Below (and Toggle Mode) |
 | Shift+Del        | Delete Cell       |
 | Ctrl+W           | Change Mode to Wolfe            |
 | Ctrl+S           | Change Mode to Scala            |
