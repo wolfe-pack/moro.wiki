@@ -19,9 +19,9 @@ Moro user:
 * In `~/src/moro/conf/application.conf` put the following:
 ```
 moro {
- docRoot = "/home/moro/doc/"
  views.editor.enabled = false
 }
 ```
+* `cd ~/src/moro/public/docs; ln -s ~/doc/wolfe-docs`
 * `cd ~/src/moro; ~/sw/sbt/bin/sbt run`
 * If that works, `~/sw/sbt/bin/sbt start &> ~/logs/moro-'date +"%F-%T"'`
