@@ -1,7 +1,7 @@
 I will be using EC2 Ubuntu as a guide.
 
 Sudo user:
-* `sudo aptitude install git unzip default-jdk gnuplot`
+* `sudo aptitude install git default-jdk gnuplot libgfortran3 wget tar`
 * `sudo adduser moro`
 * `sudo groupadd www-service`
 * `sudo usermod -g www-service moro`
